@@ -1,6 +1,6 @@
-Welcome to the color-collector wiki!
+# Welcome to the color-collector wiki!
 
-How it started ?
+## How it started 
 
 I was working to build dark mode theme on one of page but the css file was too lengthy and having many color code, so I thought there should be some extension which extract all the color and create  variable so that it would be easy to make changes to create colored theme just playing with those varaible.
 
@@ -8,11 +8,10 @@ I search but did not find any so decided to create and also this was my chance t
 
 for eg.
 
-```HTML
 <table>
 <tr>
-<th>Input</th>
-<th>CSS</th>
+<th>Initial CSS</th>
+<th>Final CSS</th>
 </tr>
 <tr>
 <td>
@@ -44,6 +43,7 @@ main {
 --main-border: #123;
 --header-bg: #456;
 }
+
 body {
   background-color:var(--body-bg);
   color: var(--body-txt);
@@ -64,12 +64,6 @@ main {
 </tr>
 </table>
 
-input 
-
-```css
-
-
-```
 
 
 earlier I have started with parsing the css file and collect all property selector and their value and then if there are any color 
